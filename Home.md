@@ -1,0 +1,10 @@
+Welcome to the Meadow Guarder wiki!
+
+This is the official wiki of Meadow Guarder. This wiki is still partially incomplete, so please help us and contribute! Please also be aware of the fact that not all of the content on this wiki is always up to date, since some updates to the game can change existing mechanics or add new ones that will affect some of the content on here. We aren't always able to adapt to such changes right away, so please help us out!
+
+### Overview:
+
+Meadow Guarder is a free to play browser rpg game. You can play today at [meadowguarder.herokuapp.com](http://meadowguarder.herokuapp.com).
+
+### Main Pages:
+
