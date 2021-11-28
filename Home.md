@@ -4,7 +4,7 @@ This is the official wiki of Meadow Guarder. This wiki is still partially incomp
 
 ### Overview:
 
-Meadow Guarder is a free to play browser rpg game. You can play today at [meadowguarder.herokuapp.com](http://meadowguarder.herokuapp.com).
+Meadow Guarder is a free to play browser RPG game. You can play today at [meadowguarder.herokuapp.com](http://meadowguarder.herokuapp.com).
 
 ### Main Pages:
 
