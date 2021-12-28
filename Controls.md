@@ -13,6 +13,15 @@
 * Scroll up to change to the item on your left
 * Scroll down to change to the item on your right
 
+# Open Crafting:
+* C key
+
+# Open Inventory:
+* I key
+
+# Open Settings:
+* B key
+
 # Interacting with NPCs:
 * Right Click or E
 
