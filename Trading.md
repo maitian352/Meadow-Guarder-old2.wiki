@@ -19,7 +19,7 @@ It is important to understand how to make good trades, otherwise, you could get 
 
 4) Understand item drop rates to make a fair and informed trade.
 
-   Some items are very easy to get and trading in order to obtain them isn't a good idea. For example, if you have powerful weapons and armor, you should avoid trading with others paper and potions, since you can easily kill Skeleton King or Ten Eyed One to get them. Furthermore, drop rates from radioactive skeletons, karate skeletons, snakes, and slimes are equal. For example, there is an equal chance that a monster will drop a death globe or azurite bar. This is important to know, because trading 10 death globes to get 3 bat wings isn't a fair trade, even if it seems like bat wings are rarer than death globes, when in fact, they have equal drop rates.
+   Some items are very easy to get and trading in order to obtain them isn't a good idea. For example, if you have powerful weapons and armor, you should avoid trading with others paper and potions, since you can easily kill Skeleton King or Ten Eyed One to get them. Furthermore, drop rates from skeletons, radioactive skeletons, karate skeletons, snakes, and slimes are equal. For example, there is an equal chance that a monster will drop a death globe or azurite bar. This is important to know, because trading 10 death globes to get 3 bat wings isn't a fair trade, even if it seems like bat wings are rarer than death globes, when in fact, they have equal drop rates.
 
 5) Consider the pros and cons of the trade.
 
