@@ -24,3 +24,10 @@ Meadow Guarder contains many shops run by NPCs who sell various items. Instead o
 * 1 Sand for 1000 Meteorite Coin (this is a joke, don't actually try buying this - trading or killing monsters would make more sense)
 * 1 Death Globe for 1 Lead
 * 1 Diamond for 1 Lead
+
+## NPC Janus's Shop (Shark Eye Sunhouse):
+
+* 1 Rosemary for 15 Silver Coins
+* 1 Daisy for 15 Silver Coins
+* 1 Golden Glow for 80 Silver Coins
+* 1 Pyroweed for 80 Silver Coins
