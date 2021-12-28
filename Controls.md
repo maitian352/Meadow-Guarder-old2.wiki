@@ -1,23 +1,23 @@
-# Controlling the player:
+# Movement Controls:
 
-* W: Move the player up
-* A: Move the player left
-* S: Move the player down
-* D: Move the player right
+* Up: W or ArrowUp
+* Down: S or ArrowDown
+* Left: A or ArrowLeft
+* Right: D or ArrowRight
 
-# Using a weapon:
-* Left click: use weapon
+# Using an Item:
+* Left Click or Q
 
-# Changing weapons:
-* Click on the weapon you want to use at the bottom of the inventory hotbar
-* Scroll up to change to the weapons on your left
-* Scroll down to change to the weapons on your right
+# Changing Selected Items:
+* Click on the item you want to use at the bottom of the inventory hotbar
+* Scroll up to change to the item on your left
+* Scroll down to change to the item on your right
 
 # Interacting with NPCs:
-* Right Click to start a conversation
+* Right Click or E
 
 # Trading with players:
-* Right Click on the player you want to tradw with
+* Right Click or E on the player you want to trade with
 
 # Using the Chat:
 * Type messages and press enter.
