@@ -55,4 +55,4 @@ As you continue to play Meadow Guarder, you will encounter various different typ
 * Location:
 * Image:
 
-Good luck fighting them!
+Good luck fighting monsters!
