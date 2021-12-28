@@ -31,3 +31,10 @@ Meadow Guarder contains many shops run by NPCs who sell various items. Instead o
 * 1 Daisy for 15 Silver Coins
 * 1 Golden Glow for 80 Silver Coins
 * 1 Pyroweed for 80 Silver Coins
+
+## NPC Mason's Shop (Coquina General Store):
+
+* 1 Mystic Scale for 1 Meteorite Coin
+* 1 Fire Feather for 80 Silver Coins
+* 1 Angel Wing for 80 Silver Coins
+* 1 Malachite for 80 Silver Coins
