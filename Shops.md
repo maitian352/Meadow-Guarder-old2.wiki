@@ -1,4 +1,4 @@
-Meadow Guarder contains many shops run by NPCs who sell various items. Instead of having to trade with other players or spend time killing monsters, you can just buy these items from a shop. Here is a list of every shop in Meadow Guarder and the items they sell:
+Meadow Guarder contains many shops run by NPCs who sell various items. Instead of having to trade with other players or spend time killing monsters, you can just buy these items from a shop. To open a shop, right click or press the E key while hovering the cursor over the NPC. This will open a conversation with the NPC and you can select "open shop" to purchase items. Here is a list of every shop in Meadow Guarder and the items they sell:
 
 ## NPC Joseph's Shop (Lightning Whelk Inn):
 
@@ -24,5 +24,3 @@ Meadow Guarder contains many shops run by NPCs who sell various items. Instead o
 
 * 1 Health Potion for 1 Gold Coin
 * 1 Mana Potion for 1 Gold Coin
-
-To open a shop, right click or press the E key while hovering the cursor over the NPC. This will open a conversation with the NPC and you can select "open shop" to purchase items.
