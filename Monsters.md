@@ -3,8 +3,11 @@ As you continue to play Meadow Guarder, you will encounter various different typ
 # Snakes
 
 * Hp: 25
-* Damage: 
-* Attack method: shoot tiny bullets
+* Damage: 5
+* Hp Regen: 2
+* Crit Chance: 0%
+* Crit Power: 0%
+* Attack Method: Spit
 * Location:
 * Image:
 
