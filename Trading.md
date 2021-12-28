@@ -23,6 +23,7 @@ It is important to understand how to make good trades, otherwise, you could get 
 
 5) Consider the pros and cons of the trade.
 
+
    What will you lose and what will you gain?
 
-Ultimately, each trade depends on the circumstance, and it can be a tough choice sometimes. But these are a few tips that can help you make well-informed trades that can maximize your gain and minimize your expense.
+Ultimately, each trade is different and it can be a tough choice sometimes. But these are a few tips that can help you make well-informed trades that can maximize your gain and minimize your expense.
