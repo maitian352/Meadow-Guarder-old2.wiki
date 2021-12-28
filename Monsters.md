@@ -1,3 +1,58 @@
 As you continue to play Meadow Guarder, you will encounter various different types of monsters. Here is a list of each type and their properties:
 
-# Snakes ![](https://meadowguarder.herokuapp.com/client/img/monsters/Snake.png)
+# Snakes
+
+* Hp: 25
+* Damage: 
+* Attack method: shoot tiny bullets
+* Location:
+* Image:
+
+# Skeletons
+
+* Hp: 
+* Damage:
+* Attack Method:
+* Location:
+* Image:
+
+# Slimes
+
+* Hp: 
+* Damage:
+* Attack Method:
+* Image:
+
+# Skeleton King
+
+* Hp: 
+* Damage:
+* Attack Method:
+* Location:
+* Image:
+
+# Radioactive Skeletons
+
+* Hp: 
+* Damage:
+* Attack Method:
+* Location:
+* Image:
+
+# Karate Skeletons
+
+* Hp: 
+* Damage:
+* Attack Method:
+* Location:
+* Image:
+
+# Ten Eyed One
+
+* Hp: 
+* Damage:
+* Attack Method:
+* Location:
+* Image:
+
+Good luck fighting them!
