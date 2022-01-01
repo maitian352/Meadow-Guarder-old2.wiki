@@ -8,3 +8,10 @@ Meadow Guarder is a free to play browser RPG game. You can play today at [meadow
 
 ### Main Pages:
 
+[Monsters](https://github.com/maitian352/Meadow-Guarder/wiki/Monsters)
+
+[Stats](https://github.com/maitian352/Meadow-Guarder/wiki/Stats)
+
+[Shops](https://github.com/maitian352/Meadow-Guarder/wiki/Shops)
+
+[Trading](https://github.com/maitian352/Meadow-Guarder/wiki/Trading)
