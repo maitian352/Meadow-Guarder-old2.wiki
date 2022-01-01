@@ -2,7 +2,7 @@ There are many stats in Meadow Guarder. All of them, including their purpose and
 
 ## Damage
 
-Damage is the most basic stat, simply, how much damage you do. There are also damage multipliers, such as you may fire a fire arrow that does 2.5x more damage then your damage stat.
+Damage is the most basic stat, simply, how much damage you do. There are also damage multipliers, such as a fire arrow that does 2.5x more damage then your damage stat.
 
 ### Damage can be increased in various ways:
 
@@ -24,24 +24,57 @@ When you are damaged, how much damage is taken is subtracted by the defense stat
 
 ## Critical Strike Chance
 
+Critical Strike Chance is the change (in percentage) that you have of doing a critical strike. This can be increased by:
+
+* Equipping specific items
+* Using specific weapons
+
 ## Critical Strike Power
+
+Critical Strike Power is the damage you do when you commit a critical strike. Your critical strike chance (in percentage) is added to 1 and multiplied by your normal damage. For example, if you have 50% critical strike power, you do 1.5 times more damage than normal. This can be increased by:
+
+* Equipping specific items
+* Using specific weapons
 
 ## Max Health
 
-Max Health, or Hp, is how much health you have.
+Max Health, or Hp, is how much health you have. This can be increased by:
+
+* Equipping specific items
+* Using specific weapons
+
+Some items also decrease your max health. 
+
+* Cactus boots decrease your max health by 22.
+* Amulet of death decreases your max health by 24.
 
 ## Health Regeneration
 
-Health Regeneration, or Hp Regen, is how much health you regenerate per second.
+Health Regeneration, or Hp Regen, is how much health you regenerate per second. This can be increased by:
+
+* Equipping specific items
+* Using health regeneration potions.
+
+Some items also decrease your health regeneration. 
+
+* Coldheart Icicle decreases your health regeneration by 24.
+* Amulet of death decreases your health regeneration by 7.
 
 ## Max Mana
 
-Max Mana is how much mana you can have at most. Mana is used for magic weapons, such as staffs.
+Max Mana is how much mana you can have at most. Mana is the rate at which you can produce projectiles (such as flames) from magic weapons, such as staffs. This can be increased by:
+
+* Equipping specific items.
 
 ## Mana Regeneration
 
-Mana Regeneration, or Mana Regen, is how much mana you regenerate per second.
+Mana Regeneration, or Mana Regen, is how much mana you regenerate per second. This can be increased by:
+
+* Equipping specific items
+* Using mana regeneration potions.
 
 ## Max Speed
 
-## Luck
+Max speed is how fast the player moves at top speed. This can be increased by:
+
+* Equipping specific items.
