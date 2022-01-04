@@ -78,3 +78,9 @@ Mana Regeneration, or Mana Regen, is how much mana you regenerate per second. Th
 Max speed is how fast the player moves at top speed. This can be increased by:
 
 * Equipping specific items.
+
+## Shield Power
+
+Shield power is the amount of damage reduction shields do. This can be increased by:
+
+* Equipping and using shields.
