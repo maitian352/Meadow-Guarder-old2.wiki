@@ -84,3 +84,10 @@ Max speed is how fast the player moves at top speed. This can be increased by:
 Shield power is the amount of damage reduction shields do. This can be increased by:
 
 * Equipping and using shields.
+
+## Luck:
+
+Luck affects how much xp you gain and the amount of items you get. Your luck stat is multiplied by the xp/amount of items you are going to receive to calculate the final amount. The luck stat is 1 by default, but it can be increased by:
+
+* Using specific items (e.g. flower hat and flower boots)
+* Clan boosts
