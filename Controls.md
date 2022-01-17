@@ -22,9 +22,6 @@
 # Open Settings:
 * B key
 
-# Open list of players:
-* P key
-
 # Interacting with NPCs:
 * Right Click or E
 
