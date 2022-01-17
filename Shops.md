@@ -20,7 +20,7 @@ Meadow Guarder contains many shops run by NPCs who sell various items. Instead o
 
 ## NPC Joseph's Shop (Lightning Whelk Inn):
 
-* 1 Gold Bar for 1 Gold Coin
+* 1 Gold Bar for 1 Silver Coin
 * 1 Sand for 1000 Meteorite Coin (this is a joke, don't actually try buying this - trading or killing monsters would make more sense)
 * 1 Death Globe for 1 Lead
 * 1 Diamond for 1 Lead
