@@ -2,13 +2,14 @@ There are many stats in Meadow Guarder. All of them, including their purpose and
 
 ## Damage
 
-Damage is the most basic stat, simply, how much damage you do. There are also damage multipliers, such as a fire arrow that does 2.5x more damage then your damage stat.
+Damage is the most basic stat, simply, how much damage you do. Each projectile has a different damage stat.
 
 ### Damage can be increased in various ways:
 
 * Through holding a weapon.
 * Through equipping some armor.
-* Through drinking potions. (not in-game yet)
+* Through drinking potions.
+* Clan boosts
 
 ## Defense
 
@@ -20,7 +21,8 @@ When you are damaged, how much damage is taken is subtracted by the defense stat
 
 * Through holding a weapon.
 * Through equipping some armor.
-* Through drinking potions. (not in-game yet)
+* Through drinking potions.
+* Clan boosts
 
 ## Critical Strike Chance
 
@@ -28,6 +30,7 @@ Critical Strike Chance is the change (in percentage) that you have of doing a cr
 
 * Equipping specific items
 * Using specific weapons
+* Clan boosts
 
 ## Critical Strike Power
 
@@ -35,6 +38,7 @@ Critical Strike Power is the damage you do when you commit a critical strike. Yo
 
 * Equipping specific items
 * Using specific weapons
+* Clan boosts
 
 ## Max Health
 
@@ -42,6 +46,7 @@ Max Health, or Hp, is how much health you have. This can be increased by:
 
 * Equipping specific items
 * Using specific weapons
+* Clan boosts
 
 Some items also decrease your max health. 
 
@@ -54,6 +59,7 @@ Health Regeneration, or Hp Regen, is how much health you regenerate per second. 
 
 * Equipping specific items
 * Using health regeneration potions.
+* Clan boosts
 
 Some items also decrease your health regeneration. 
 
@@ -65,6 +71,7 @@ Some items also decrease your health regeneration.
 Max Mana is how much mana you can have at most. Mana is the rate at which you can produce projectiles (such as flames) from magic weapons, such as staffs. This can be increased by:
 
 * Equipping specific items.
+* Clan boosts
 
 ## Mana Regeneration
 
@@ -72,18 +79,21 @@ Mana Regeneration, or Mana Regen, is how much mana you regenerate per second. Th
 
 * Equipping specific items
 * Using mana regeneration potions.
+* Clan boosts
 
 ## Max Speed
 
 Max speed is how fast the player moves at top speed. This can be increased by:
 
 * Equipping specific items.
+* Clan boosts
 
 ## Shield Power
 
 Shield power is the amount of damage reduction shields do. This can be increased by:
 
 * Equipping and using shields.
+* Clan boosts
 
 ## Luck:
 
