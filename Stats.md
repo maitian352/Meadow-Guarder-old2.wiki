@@ -101,3 +101,9 @@ Luck affects how much xp you gain and the amount of items you get. Your luck sta
 
 * Using specific items (e.g. flower hat and flower boots)
 * Clan boosts
+
+### Luck (Advanced)
+
+The amount of xp you gain is simply multiplied by how much luck you have, however item drops are more complicated.
+
+Some items have a chance of dropping, like the Mystic Porcelain Berry, which has a 1% base chance to drop from a Porcelain Plant. Suppose you have a luck of 1.5. This means that there is a 1.5% chance for a Mystic Porcelain Berry to drop. However, when the Mystic Porcelain Berry does drop, you also get 1.5x more Mystic Porcelain Berries, essentially luck squared.
